@@ -274,7 +274,7 @@ def toolbox(theme, name, phone):
     for label, tools in TOOLS.items():
         line = ""
         for tool in tools.split(", "):
-            if phone and line and len(f"{line}, {tool},") > 35:
+            if phone and line and len(f"{line}, {tool},") > 34:
                 lines.append((label, line + ","))
                 label, line = "", tool
             else:
