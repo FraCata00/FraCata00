@@ -1,117 +1,45 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:282828,50:d65d0e,100:fabd2f&height=200&section=header&text=Francesco%20Cataldo&fontSize=48&fontColor=ebdbb2&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Python%20%7C%20Django%20%7C%20Vue&descSize=18&descColor=ebdbb2&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
+<!-- The images are drawn by draw.py. -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/header-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg">
+  <img src="images/header-light.svg" width="100%" alt="Francesco Cataldo, full-stack developer in Turin, mostly Python and Django">
+</picture>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FABD2F&center=true&vCenter=true&width=620&lines=Full-stack+developer%2C+Python+%26+Django+%F0%9F%90%8D;DRF+%2B+Celery+%2B+Redis+architectures+%E2%9A%99%EF%B8%8F;Vue+3+%26+Nuxt+4+on+the+frontend+%E2%9A%A1;PostgreSQL+performance+nerd+%F0%9F%90%98;Arch+Linux+%26+Neovim+daily+driver+%F0%9F%96%A5%EF%B8%8F" alt="Typing SVG" />
+I work on products people use every day, from the database to the web app to the phone in their hand. I'm at [Spinforward](https://spinforward.it), with 5+ years of experience.
+
+[francescocataldo.dev](https://francescocataldo.dev) · [LinkedIn](https://www.linkedin.com/in/francesco-cataldo/) · [hello@francescocataldo.dev](mailto:hello@francescocataldo.dev)
+
+### Work
+
+<a href="https://francescocataldo.dev/work/interpreting-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/interpreting-platform-dark.svg"><img src="images/interpreting-platform-light.svg" width="420" alt="One platform, from the request to the invoice: an interpreting services platform"></picture></a>
+<a href="https://francescocataldo.dev/work/interpreter-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/interpreter-app-dark.svg"><img src="images/interpreter-app-light.svg" width="420" alt="The phone rings, an interpreter answers: an app for iOS and Android"></picture></a>
+<a href="https://francescocataldo.dev/work/monitoring-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/monitoring-platform-dark.svg"><img src="images/monitoring-platform-light.svg" width="420" alt="From the sensor to the chart: a structural monitoring platform"></picture></a>
+<a href="https://francescocataldo.dev/work/call-recordings/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/call-recordings-dark.svg"><img src="images/call-recordings-light.svg" width="420" alt="Did anyone answer? An analysis of phone recordings"></picture></a>
+
+### Open source
+
+<a href="https://github.com/FraCata00/django-istat-italian-places">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/italian-places-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/italian-places-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/italian-places-dark.svg">
+  <img src="images/italian-places-light.svg" width="100%" alt="django-istat-italian-places: every Italian municipality, as a Django model">
+</picture>
 </a>
 
-<br/>
+[On PyPI](https://pypi.org/project/django-istat-italian-places/) · [How it works](https://francescocataldo.dev/work/italian-places/) · [Public API](https://github.com/FraCata00/django-istat-deploy)
 
-<img src="https://komarev.com/ghpvc/?username=FraCata00&label=Profile%20views&color=fe8019&style=flat-square" alt="profile views" />
-&nbsp;
-<a href="https://www.linkedin.com/in/francesco-cataldo/"><img src="https://img.shields.io/badge/LinkedIn-Francesco%20Cataldo-458588?style=flat-square" alt="linkedin"/></a>
-&nbsp;
-<a href="https://francescocataldo.dev"><img src="https://img.shields.io/badge/Portfolio-francescocataldo.dev-98971a?style=flat-square" alt="portfolio"/></a>
-</div>
+### Toolbox
 
-<!-- ============================================ -->
-<!--                  ABOUT ME                    -->
-<!-- ============================================ -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/toolbox-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/toolbox-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/toolbox-dark.svg">
+  <img src="images/toolbox-light.svg" width="100%" alt="Backend: Python, Django, DRF, Celery, FastAPI. Data: PostgreSQL, Redis, SQLite, NumPy. AI: Claude Code, Ollama, faster-whisper. Web: TypeScript, Vue 3, Nuxt 4, Vuetify, ECharts. Mobile: Flutter, Dart, Patrol. Tests: pytest, factory_boy. Ship: Docker, Traefik, Gunicorn, GitLab CI/CD. OS: Arch Linux. Editor: Neovim, VS Code.">
+</picture>
 
-## 🧑‍💻 About Me
-
-```python
-class Francesco:
-    def __init__(self):
-        self.role      = "Full-stack developer"
-        self.company   = "Spinforward S.R.L."
-        self.location  = "Turin, Italy 🇮🇹"
-        self.focus     = ["Clean backend architecture", "API design", "Performance"]
-        self.os        = "Arch Linux (btw)"
-        self.editor    = "Neovim/VSCode"
-
-    def current_work(self) -> list[str]:
-        return [
-            "IoT telemetry platforms on Django + PostgreSQL",
-            "Business management apps with Vue 3 / Nuxt 4 frontends",
-            "Squeezing milliseconds out of SQL queries 🐘",
-        ]
-```
-
-- 🔭 Building scalable web apps & APIs — backend-heavy, full-stack when needed
-- 🐘 Deep into **PostgreSQL** optimization: partial indexes, `EXPLAIN ANALYZE`, fewer queries
-- 🤖 Tinkering with local **LLMs** (Ollama / Qwen) for in-house coding & data tooling
-- 📦 Maintainer of [`django-istat-italian-places`](https://github.com/FraCata00/django-istat-italian-places) on PyPI
-- 💬 Ask me about Django service layers, custom managers, Celery pipelines & `factory_boy` testing
-
-<!-- ============================================ -->
-<!--                 TECH STACK                   -->
-<!-- ============================================ -->
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Backend**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-A30000?style=for-the-badge&logo=django&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
-
-**Frontend & Mobile**
-
-![Vue.js](https://img.shields.io/badge/Vue%203-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt%204-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![ECharts](https://img.shields.io/badge/Apache%20ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
-
-**Databases & Caching**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**DevOps & Tooling**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-
-<!-- ============================================ -->
-<!--              FEATURED PROJECTS               -->
-<!-- ============================================ -->
-
-## 📌 Featured Projects
-
-### 🇮🇹 [django-istat-italian-places](https://github.com/FraCata00/django-istat-italian-places)
-[![PyPI](https://img.shields.io/pypi/v/django-istat-italian-places?style=flat-square&color=fabd2f)](https://pypi.org/project/django-istat-italian-places/)
-[![Stars](https://img.shields.io/github/stars/FraCata00/django-istat-italian-places?style=flat-square&color=fe8019)](https://github.com/FraCata00/django-istat-italian-places/stargazers)
-
-A plug-and-play Django app exposing official **ISTAT** geographic data (Regions, Provinces, Cities) as structured models, ready for REST. Published on **PyPI**.
-
-### 🚀 [django-istat-deploy](https://github.com/FraCata00/django-istat-deploy)
-
-A public REST API wrapping the package above, deployed on **Koyeb** for live querying of Italian *comuni · province · regioni*.
-
-<!-- ============================================ -->
-<!--                   SNAKE                      -->
-<!-- ============================================ -->
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/FraCata00/FraCata00/output/snake.svg" alt="contribution snake" width="100%" />
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fabd2f,50:d65d0e,100:282828&height=120&section=footer" width="100%" alt="footer"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FraCata00/FraCata00/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/FraCata00/FraCata00/output/snake.svg" width="100%" alt="A snake eats my GitHub contributions of the last year">
+</picture>
