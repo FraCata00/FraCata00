@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       - name: Generate snake.svg
         uses: Platane/snk@v3
         with:
@@ -23,6 +27,10 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#af3a03&color_dots=#f1ebdd,#e3c9a0,#d99a4e,#c4651c,#af3a03
             dist/snake-dark.svg?color_snake=#fabd2f&color_dots=#282828,#5d4726,#8f5a1e,#c76a17,#fe8019
+
+      # The step above runs in a container, and its files belong to root.
+      - name: Draw the version for phones
+        run: sudo python3 snake_phone.py dist/snake.svg dist/snake-dark.svg
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
